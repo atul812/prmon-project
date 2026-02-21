@@ -1,0 +1,15 @@
+{
+  "HW": {
+    "cpu": {
+      "CPUs": 8,
+      "Sockets": "-",
+      "ThreadsPerCore": 1
+    },
+    "mem": {
+      "MemTotal": 8025000
+    }
+  },
+  "prmon": {
+    "Version": "3.2.0"
+  }
+}

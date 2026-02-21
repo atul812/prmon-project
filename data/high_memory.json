@@ -1,0 +1,50 @@
+{
+  "Avg": {
+    "nprocs": 1.0,
+    "nthreads": 1.0,
+    "pss": 1462141.0,
+    "rchar": 395160.0,
+    "read_bytes": 0.0,
+    "rss": 1463068.0,
+    "rx_bytes": 0.0,
+    "rx_packets": 0.0,
+    "swap": 0.0,
+    "tx_bytes": 0.0,
+    "tx_packets": 0.0,
+    "vmem": 1469312.0,
+    "wchar": 0.0,
+    "write_bytes": 0.0
+  },
+  "HW": {
+    "cpu": {
+      "CPUs": 8,
+      "Sockets": "-",
+      "ThreadsPerCore": 1
+    },
+    "mem": {
+      "MemTotal": 8025000
+    }
+  },
+  "Max": {
+    "nprocs": 1,
+    "nthreads": 1,
+    "pss": 1960104,
+    "rchar": 169919,
+    "read_bytes": 0,
+    "rss": 1961032,
+    "rx_bytes": 0,
+    "rx_packets": 0,
+    "stime": 1,
+    "swap": 0,
+    "tx_bytes": 0,
+    "tx_packets": 0,
+    "utime": 0,
+    "vmem": 1966148,
+    "wchar": 0,
+    "write_bytes": 0,
+    "wtime": 43
+  },
+  "prmon": {
+    "Version": "3.2.0"
+  }
+}
